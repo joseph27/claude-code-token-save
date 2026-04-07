@@ -1,0 +1,51 @@
+{
+  "description": "Token-save model routing. When token-save mode is ON, agents are spawned with the model specified here instead of defaulting to Opus.",
+  "tiers": {
+    "opus": {
+      "description": "Complex reasoning, root-cause analysis, critical judgment — keep max quality",
+      "skills": [
+        "systematic-debugging",
+        "investigate",
+        "evaluate-findings"
+      ]
+    },
+    "sonnet": {
+      "description": "Most planning, reviewing, building — good quality at ~3x cheaper",
+      "skills": [
+        "audit",
+        "brainstorming",
+        "executing-plans",
+        "review-code",
+        "review-plan",
+        "review-spec",
+        "peer-review-code",
+        "peer-review-plan",
+        "peer-review-spec",
+        "review-correctness",
+        "review-security",
+        "review-quality",
+        "review-api-usage",
+        "review-test-coverage",
+        "review-tooling",
+        "review-dependencies",
+        "find-dead-code",
+        "simplify-code",
+        "requesting-code-review",
+        "subagent-driven-development",
+        "dispatching-parallel-agents",
+        "writing-plans"
+      ]
+    },
+    "haiku": {
+      "description": "Mechanical, low-judgment tasks — cheapest tier",
+      "skills": [
+        "verification-before-completion",
+        "finishing-a-development-branch",
+        "using-git-worktrees",
+        "simplify"
+      ]
+    }
+  },
+  "default_when_on": "sonnet",
+  "default_when_off": "opus"
+}
